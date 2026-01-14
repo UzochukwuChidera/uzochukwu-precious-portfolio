@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/uzochukwu-precious-portfolio/static/css/main.a58f1df2.css",
+    "main.js": "/uzochukwu-precious-portfolio/static/js/main.666749db.js",
+    "static/js/453.566235af.chunk.js": "/uzochukwu-precious-portfolio/static/js/453.566235af.chunk.js",
+    "index.html": "/uzochukwu-precious-portfolio/index.html",
+    "main.a58f1df2.css.map": "/uzochukwu-precious-portfolio/static/css/main.a58f1df2.css.map",
+    "main.666749db.js.map": "/uzochukwu-precious-portfolio/static/js/main.666749db.js.map",
+    "453.566235af.chunk.js.map": "/uzochukwu-precious-portfolio/static/js/453.566235af.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a58f1df2.css",
+    "static/js/main.666749db.js"
+  ]
+}
